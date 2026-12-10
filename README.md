@@ -18,7 +18,7 @@ Ask once, get several answers — then let the models debate, and let the deputy
 - **Config export / import:** export downloads `ai-roundtable-config.json` with members, URLs, model IDs, switches, rules and memory — never API keys. Keys are stored server-side and must be re-entered after restore.
 - **Cost safety:** paid models need a per-send checkbox confirmation before sending (with the debate-round multiplier shown). Paid models are never auto-retried; free models retry up to 3 times. An idempotency key prevents double-charging on a retried send.
 
-## Members (6, all enabled)
+## Members (7, all enabled)
 
 | Member | Model | Endpoint | Paid |
 | --- | --- | --- | --- |
@@ -28,6 +28,9 @@ Ask once, get several answers — then let the models debate, and let the deputy
 | 豆包 | doubao-seed-2-1-lite-260915 | ark.cn-beijing.volces.com/api/v3 | Yes |
 | DeepSeek | deepseek-chat | api.deepseek.com/v1 | Yes |
 | Groq | llama-3.3-70b-versatile | api.groq.com/openai/v1 | No |
+| Grok | grok-4.7 | api.x.ai/v1 | Yes |
+
+Note: Grok (xAI) is a different provider from Groq — Grok is listed separately above.
 
 ## Roles (3 levels, no fixed jobs)
 
